@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+//this gives the user a pop up saying welcome to my page
+function myFunction() {
+	alert("Welcome to my page!");
+}
+//this gives the user a pop up saying you double clicked the 2nd paragraph after double clicking the said 2nd paragraph
+function doubleClick() {
+  alert("You double clicked the 2nd paragraph!");
+}
+</script>
+</head>
+<body onload="myFunction()">
+
+<h1 id = "heading"; onclick = "Function()"> Fallenmedia </h1> 
+
+<article> 
+
+	<p id = "first"; onmouseover="mouseOver()" onmouseout="mouseOut()"> mouse in mouse out im also al, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
+    
+    <p id = "second"; ondblclick="doubleClick()"> luci is an absent father Anyways double click me and sate your curious little mind, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
+    
+    <p id = "third"> hi me vox populi i copy al, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
+    
+    <p id = "fourth"; onwheel="mouseScroll()"> Scroll your mouse on me ;) consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. </p>
+    
+</article>
+
+<script>
+// this changes background color of 1st and 3rd paragraphs when mouse hovers upon them
+function mouseOver() {
+  document.getElementById("first").style.backgroundColor = "red";
+  document.getElementById("third").style.backgroundColor = "blue";
+}
+// this changes the background color of 1st and 3rd paragraphs back to its normal color when mouse leaves its hover on them
+function mouseOut() {
+  document.getElementById("first").style.backgroundColor = "white";
+  document.getElementById("third").style.backgroundColor = "white";
+}
+// this changes background color of 4th paragraph to purple when mouse scrolls on it
+function mouseScroll() {
+  document.getElementById("fourth").style.backgroundColor = "purple";
+}
+</script>
+</body>
+</html>
+
